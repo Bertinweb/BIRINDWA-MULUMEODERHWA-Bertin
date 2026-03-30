@@ -1,0 +1,34 @@
+body{
+    background-color: rgba(65, 65, 83, 0.898);
+    color: #fff;
+}
+
+nav{
+    background-color: rgb(155, 147, 167);
+    padding: 25px;
+    font-stretch: 30px;
+    margin: -7px;
+
+}
+ul{
+    list-style: none;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+}
+a{
+    color: rgb(148, 119, 119);
+    font-size: 20px;
+    text-decoration: none;
+}
+.main{
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    height: 800px;
+    background-image: url("../Mr\ BER.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -70px;
+    padding-top: 1%;
+}
